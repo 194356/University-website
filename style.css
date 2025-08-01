@@ -1,0 +1,499 @@
+.form-overlay {
+  position: absolute !important;
+  top: 20px;
+  left: 30px;
+  z-index: 2;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.carouse-item {
+  position: relative !important;
+}
+
+
+
+
+
+
+
+
+.form-overlay {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  z-index: 10;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.form-overlay input,
+.form-overlay button {
+  margin-bottom: 10px;
+}
+
+.carousel-item {
+  position: relative;
+  /* Important for overlay */
+}
+
+.btn ul {
+  display: flex !important;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.frm {
+  width: 300px !important;
+}
+
+.owl-stage {
+  display: flex;
+}
+
+.g-4 {
+  display: flex;
+}
+
+.second-img {
+  border-radius: 50%;
+  border: 4px solid yellow;
+}
+
+.advantage {
+  background: url(images/sharda_building.webp) no-repeat left bottom 0px;
+  padding-top: 6%;
+}
+
+.two-box {
+  margin-top: 16% !important;
+  padding-top: 8% !important;
+}
+
+.sharda {
+  background-color: red !important;
+
+}
+
+.orange {
+  color: orangered !important;
+}
+
+.whyy {
+  margin-top: 6% !important;
+}
+
+.mb-lg-5 li {
+  margin-bottom: 3rem !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.m-auto {
+  margin: auto !important;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem !important;
+}
+
+.usp_icon {
+  background: url(https://sharda-website-cdn-bucket.s3.ap-south-1.amazonaws.com/admissions.sharda.ac.in/apply/img/usp_icon.png) no-repeat center top;
+}
+
+.usp_icon_img {
+  width: 88px;
+  height: 78px;
+  display: block;
+}
+
+.usp_icon9 {
+  background-position: -264px -78px;
+}
+
+.m-auto {
+  margin: auto;
+}
+
+/** For the <div class="col-12"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.row>* {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--bs-gutter-x)/2);
+  padding-left: calc(var(--bs-gutter-x)/2);
+  margin-top: var(--bs-gutter-y);
+}
+
+.col-12 {
+  flex: 0 0 auto;
+  width: 100%;
+}
+
+/** For the <div class="row"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(var(--bs-gutter-y)*-1);
+  margin-right: calc(var(--bs-gutter-x)/-2);
+  margin-left: calc(var(--bs-gutter-x)/-2);
+}
+
+/** For the <div class="case-item position-relative overflow-hidden pt-lg-5 pt-3 pb-pb-lg-5 p-2"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.overflow-hidden {
+  overflow: hidden !important;
+}
+
+.position-relative {
+  position: relative !important;
+}
+
+.p-2 {
+  padding: .5rem !important;
+}
+
+.pt-3 {
+  padding-top: 1rem !important;
+}
+
+.pt-lg-5 {
+  padding-top: 3rem !important;
+}
+
+/** For the <div class="testimonial-item"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/** For the <div class="owl-item active" style="width: 185.2px;"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.owl-carousel,
+.owl-carousel .owl-item {
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+}
+
+.owl-carousel .owl-item,
+.owl-carousel .owl-wrapper {
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+  -ms-backface-visibility: hidden;
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  -ms-transform: translate3d(0, 0, 0);
+}
+
+.owl-carousel .owl-item {
+  min-height: 1px;
+  float: left;
+  -webkit-backface-visibility: hidden;
+  -webkit-touch-callout: none;
+}
+
+.owl-carousel.owl-drag .owl-item {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/** For the <div class="owl-stage" style="transform: translate3d(-2407px, 0px, 0px); transition: 1s; width: 3519px;"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.owl-carousel .owl-stage {
+  position: relative;
+  -ms-touch-action: pan-Y;
+  -moz-backface-visibility: hidden;
+}
+
+/** For the <div class="owl-stage-outer"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.owl-carousel .owl-stage-outer {
+  position: relative;
+  overflow: hidden;
+  -webkit-transform: translate3d(0, 0, 0);
+}
+
+/** For the <div class="owl-carousel testimonial-carousel2 owl-loaded owl-drag"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.owl-carousel,
+.owl-carousel .owl-item {
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+}
+
+.owl-carousel {
+  display: none;
+  width: 100%;
+  z-index: 1;
+}
+
+.testimonial-carousel,
+.testimonial-carousel2,
+.testimonial-carousel3,
+.testimonial-carousel4,
+.testimonial-carousel5,
+.testimonial-carouselfour {
+  position: relative;
+}
+
+.no-js .owl-carousel,
+.owl-carousel.owl-loaded {
+  display: block;
+}
+
+/** For the <div class="text-center usps_mr"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+/** For the <div class="col-lg-10"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.row>* {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--bs-gutter-x)/2);
+  padding-left: calc(var(--bs-gutter-x)/2);
+  margin-top: var(--bs-gutter-y);
+}
+
+.col-lg-10 {
+  flex: 0 0 auto;
+  width: 83.3333333333%;
+}
+
+/** For the <div class="row g-4"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(var(--bs-gutter-y)*-1);
+  margin-right: calc(var(--bs-gutter-x)/-2);
+  margin-left: calc(var(--bs-gutter-x)/-2);
+}
+
+.g-4,
+.gx-4 {
+  --bs-gutter-x: 1.5rem;
+}
+
+.g-4,
+.gy-4 {
+  --bs-gutter-y: 1.5rem;
+}
+
+/** For the <div class="container"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.container,
+.container-fluid,
+.container-xxl,
+.container-xl,
+.container-lg,
+.container-md,
+.container-sm {
+  width: 100%;
+  padding-right: var(--bs-gutter-x, 0.75rem);
+  padding-left: var(--bs-gutter-x, 0.75rem);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.container-sm,
+.container {
+  max-width: 540px;
+}
+
+.container-md,
+.container-sm,
+.container {
+  max-width: 720px;
+}
+
+.container-lg,
+.container-md,
+.container-sm,
+.container {
+  max-width: 960px;
+}
+
+.container-xl,
+.container-lg,
+.container-md,
+.container-sm,
+.container {
+  max-width: 1140px;
+}
+
+/** For the <div class="container-fluid"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.container,
+.container-fluid,
+.container-xxl,
+.container-xl,
+.container-lg,
+.container-md,
+.container-sm {
+  width: 100%;
+  padding-right: var(--bs-gutter-x, 0.75rem);
+  padding-left: var(--bs-gutter-x, 0.75rem);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/** For the <div id="usps"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/** For the <body ng-controller="Reg as CR" class="ng-scope"> element **/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #555;
+  background-color: #fff;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body {
+  --bs-link-color: var(--dark-color);
+  --bs-link-hover-color: var(--dark-color);
+  --bs-link-color-rgb: 40, 40, 40;
+  --bs-link-hover-color-rgb: 0, 0, 0;
+  --bs-light-rgb: 248, 248, 248;
+  --bs-body-font-family: var(--body-font);
+  --bs-body-font-size: 1.4rem;
+  --bs-body-font-weight: 300;
+  --bs-body-line-height: 1.4rem;
+  --bs-body-color: var(--dark-color);
+  --bs-primary: #4CC082;
+  --bs-primary-rgb: 76, 192, 130;
+  --bs-primary-bg-subtle: #E2F3F0;
+  --bs-border-color: #F7F7F7;
+  --bs-secondary: #115065;
+  --bs-secondary-rgb: 236, 108, 90;
+  --bs-secondary-bg-subtle: #FFE9E5;
+  --bs-tertiary: #f8be60;
+  --bs-tertiary-bg-subtle: #FFEED3;
+}
+
+body {
+  color: #222;
+  font-family: 'Roboto';
+  line-height: 24px;
+  font-size: 17px;
+  font-weight: 300;
+}
+
+.custom-control-label{
+  font-size: 2px !important;
+}
+#gredi{
+  background-color:#951e3a !important ;
+}
